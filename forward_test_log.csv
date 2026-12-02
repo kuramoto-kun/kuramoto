@@ -369,3 +369,13 @@ Date,Ticker,Name,Condition,EntryPrice,TargetReturn5d,ActualReturn5d,ExitPrice,Pr
 2026-12-01,6103.T,オークマ,Return_TOP5_Prob60,4025.0,0.0531,,,,Open
 2026-12-01,6762.T,TDK,Return_TOP5_Prob60,2548.5,0.0524,,,,Open
 2026-12-01,4503.T,アステラス製薬,Return_TOP5_Prob60,2905.5,0.0413,,,,Open
+2026-12-02,8354.T,静岡フィナンシャルグループ,Probability_TOP5,6629.0,0.0298,,,,Open
+2026-12-02,6103.T,オークマ,Probability_TOP5,4025.0,0.0545,,,,Open
+2026-12-02,7912.T,大日本印刷,Probability_TOP5,2582.0,0.0269,,,,Open
+2026-12-02,9433.T,KDDI,Probability_TOP5,2782.0,0.0401,,,,Open
+2026-12-02,6501.T,日立製作所,Probability_TOP5,5372.0,0.0374,,,,Open
+2026-12-02,6857.T,アドバンテスト,Return_TOP5_Prob60,28060.0,0.0958,,,,Open
+2026-12-02,8053.T,双日,Return_TOP5_Prob60,1654.5,0.0729,,,,Open
+2026-12-02,6103.T,オークマ,Return_TOP5_Prob60,4025.0,0.0545,,,,Open
+2026-12-02,6762.T,TDK,Return_TOP5_Prob60,2548.5,0.0524,,,,Open
+2026-12-02,4503.T,アステラス製薬,Return_TOP5_Prob60,2905.5,0.0413,,,,Open

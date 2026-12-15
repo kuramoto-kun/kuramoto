@@ -459,3 +459,13 @@ Date,Ticker,Name,Condition,EntryPrice,TargetReturn5d,ActualReturn5d,ExitPrice,Pr
 2026-12-14,8795.T,T&Dホールディングス,Return_TOP5_Prob60,4593.0,0.0505,,,,Open
 2026-12-14,9984.T,ソフトバンクグループ,Return_TOP5_Prob60,3512.0,0.0491,,,,Open
 2026-12-14,6103.T,オークマ,Return_TOP5_Prob60,3900.0,0.0477,,,,Open
+2026-12-15,8035.T,東京エレクトロン,Probability_TOP5,7821.0,0.0048,,,,Open
+2026-12-15,9766.T,コナミグループ,Probability_TOP5,31810.0,0.0246,,,,Open
+2026-12-15,8795.T,T&Dホールディングス,Probability_TOP5,4593.0,0.0505,,,,Open
+2026-12-15,8591.T,オリックス,Probability_TOP5,5208.0,0.0199,,,,Open
+2026-12-15,8308.T,りそなホールディングス,Probability_TOP5,1900.0,0.0436,,,,Open
+2026-12-15,6952.T,カシオ計算機,Return_TOP5_Prob60,2139.5,0.0625,,,,Open
+2026-12-15,8306.T,三菱UFJフィナンシャル・グループ,Return_TOP5_Prob60,3031.0,0.052,,,,Open
+2026-12-15,8795.T,T&Dホールディングス,Return_TOP5_Prob60,4593.0,0.0505,,,,Open
+2026-12-15,9984.T,ソフトバンクグループ,Return_TOP5_Prob60,3512.0,0.0491,,,,Open
+2026-12-15,6103.T,オークマ,Return_TOP5_Prob60,3900.0,0.0472,,,,Open
